@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nest - Food & Grocery Template</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-container">
+      <div class="top-left">
+        <a href="#">About Us</a>
+        <a href="#">My Account</a>
+        <a href="#">Wishlist</a>
+        <a href="#">Order Tracking</a>
+      </div>
+      <div class="top-center">
+        <span>Super Value Deals - Save more with coupons</span>
+      </div>
+      <div class="top-right">
+        <span>Need help? Call Us:<strong class="phone">+1800900122</strong></span>
+        <select><option>English</option></select>
+        <select><option>INR</option></select>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="container header-container">
+      <div class="logo">
+        <a href="#">
+          <img src="Images/Logo.jpg" alt="Logo">
+          <span class="logo-text">Nest</span>
+        </a>
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search for products...">
+        <button class="search-btn">Search</button>
+      </div>
+
+      <div class="header-actions">
+        <button class="vendor-btn">Become Vendor &rarr;</button>
+        <div class="action-item">
+          <i class="fa-solid fa-arrows-rotate"></i>
+          <span>Compare</span>
+        </div>
+        <div class="action-item">
+          <i class="fa-regular fa-heart"></i>
+          <span>Wishlist</span>
+        </div>
+        <div class="action-item cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="badge">0</span>
+          <span>Cart</span>
+        </div>
+        <div class="action-item">
+          <i class="fa-regular fa-user"></i>
+          <span>Account</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="nav-bar">
+    <div class="container nav-container">
+      <button class="browse-btn">
+        <i class="fa-solid fa-border-all"></i> Browse All Categories <i class="fa-solid fa-chevron-down"></i>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#" class="hot-deals"><i class="fa-solid fa-fire"></i> Hot Deals</a></li>
+        <li><a href="#" class="active">Home <i class="fa-solid fa-chevron-down"></i></a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Shop <i class="fa-solid fa-chevron-down"></i></a></li>
+        <li><a href="#">Vendors <i class="fa-solid fa-chevron-down"></i></a></li>
+        <li><a href="#">Mega Menu <i class="fa-solid fa-chevron-down"></i></a></li>
+        <li><a href="#">Blog <i class="fa-solid fa-chevron-down"></i></a></li>
+        <li><a href="#">Pages <i class="fa-solid fa-chevron-down"></i></a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+      <div class="hero-content">
+        <h1>Fresh Vegetables<br>Big discount</h1>
+        <p>Save up to 50% off on your first order</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Your email address">
+          <button>Subscribe</button>
+        </div>
+      </div>
+
+      <!-- Hero Image -->
+      <div class="hero-image">
+        <img src="Images/Hero-Banner.png" alt="Cart Banner" class="hero-img-element">
+      </div>
+
+      <div class="banner-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+      </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="featured-categories">
+      <div class="section-header">
+        <h3>Featured Categories</h3>
+        <div class="cat-filters">
+          <a href="javascript:void(0)" onclick="filterByCategory('milks')">Cake & Milk</a>
+          <a href="javascript:void(0)" onclick="filterByCategory('all')">Coffees & Teas</a>
+          <a href="javascript:void(0)" onclick="filterByCategory('all')">Pet Foods</a>
+          <a href="javascript:void(0)" onclick="filterByCategory('vegetables')">Vegetables</a>
+        </div>
+      </div>
+      <div class="categories-grid" id="categoriesGrid">
+        <!-- Generates via JS -->
+      </div>
+    </section>
+
+    <!-- Promo Banners -->
+    <section class="promo-banners">
+      <!-- Card 1 -->
+      <div class="promo-card bg-1">
+        <div class="banner-content">
+          <h3>Everyday Fresh &<br>Clean with Our<br>Products</h3>
+          <button class="btn-shop">Shop Now <i class="fa-solid fa-arrow-right-long"></i></button>
+        </div>
+        <img src="Images/Card-1.png" alt="Onions" class="banner-img">
+      </div>
+
+      <!-- Card 2 -->
+      <div class="promo-card bg-2">
+        <div class="banner-content">
+          <h3>Make your Breakfast<br>Healthy and Easy</h3>
+          <button class="btn-shop">Shop Now <i class="fa-solid fa-arrow-right-long"></i></button>
+        </div>
+        <img src="Images/Card-2.png" alt="Healthy Drink" class="banner-img">
+      </div>
+
+      <!-- Card 3 -->
+      <div class="promo-card bg-3">
+        <div class="banner-content">
+          <h3>The best Organic<br>Products Online</h3>
+          <button class="btn-shop">Shop Now <i class="fa-solid fa-arrow-right-long"></i></button>
+        </div>
+        <img src="Images/Card-3.png" alt="Organic Veggies" class="banner-img">
+      </div>
+    </section>
+
+    <!-- Popular Products -->
+    <section class="popular-products" id="productsSection">
+      <div class="section-header">
+        <h3>Popular Products</h3>
+        <div class="filter-tabs" id="filterTabs">
+          <button class="tab active" onclick="filterByCategory('all', this)">All</button>
+          <button class="tab" onclick="filterByCategory('baking', this)">Baking material</button>
+          <button class="tab" onclick="filterByCategory('fruits', this)">Fresh Fruits</button>
+          <button class="tab" onclick="filterByCategory('milks', this)">Milks & Dairies</button>
+          <button class="tab" onclick="filterByCategory('meats', this)">Meats</button>
+          <button class="tab" onclick="filterByCategory('vegetables', this)">Vegetables</button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Generates via JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <!-- Features Banner -->
+    <div class="container footer-features">
+      <div class="feature-item">
+        <i class="fa-solid fa-tag"></i>
+        <div>
+          <h4>Best prices & offers</h4>
+          <p>Orders $50 or more</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-truck"></i>
+        <div>
+          <h4>Free delivery</h4>
+          <p>24/7 amazing services</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-handshake"></i>
+        <div>
+          <h4>Great daily deal</h4>
+          <p>When you sign up</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-arrows-rotate"></i>
+        <div>
+          <h4>Wide assortment</h4>
+          <p>Mega Discounts</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-box"></i>
+        <div>
+          <h4>Easy returns</h4>
+          <p>Within 30 days</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Footer Links -->
+    <div class="container footer-top">
+      <div class="footer-col about-col">
+        <div class="footer-logo-wrapper">
+          <img src="Images/Logo.jpg" alt="Logo">
+          <span class="logo-text">Nest</span>
+        </div>
+        <p class="tagline">Awesome grocery store website template</p>
+        <ul class="contact-info">
+          <li><i class="fa-solid fa-location-dot"></i> <strong>Address:</strong> 5171 W Campbell Ave United States</li>
+          <li><i class="fa-solid fa-headset"></i> <strong>Call Us:</strong> (+91) - 540-025-124553</li>
+          <li><i class="fa-regular fa-paper-plane"></i> <strong>Email:</strong> sale@Nest.com</li>
+          <li><i class="fa-regular fa-clock"></i> <strong>Hours:</strong> 10:00 - 18:00, Mon - Sat</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Delivery Information</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Support Center</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Account</h4>
+        <ul>
+          <li><a href="#">Sign In</a></li>
+          <li><a href="#">View Cart</a></li>
+          <li><a href="#">My Wishlist</a></li>
+          <li><a href="#">Track My Order</a></li>
+          <li><a href="#">Help Ticket</a></li>
+          <li><a href="#">Shipping Details</a></li>
+          <li><a href="#">Compare products</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Corporate</h4>
+        <ul>
+          <li><a href="#">Become a Vendor</a></li>
+          <li><a href="#">Affiliate Program</a></li>
+          <li><a href="#">Farm Business</a></li>
+          <li><a href="#">Farm Careers</a></li>
+          <li><a href="#">Our Suppliers</a></li>
+          <li><a href="#">Accessibility</a></li>
+          <li><a href="#">Promotions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Popular</h4>
+        <ul>
+          <li><a href="#">Milk & Flavoured Milk</a></li>
+          <li><a href="#">Butter and Margarine</a></li>
+          <li><a href="#">Eggs Substitutes</a></li>
+          <li><a href="#">Marmalades</a></li>
+          <li><a href="#">Sour Cream and Dips</a></li>
+          <li><a href="#">Tea & Kombucha</a></li>
+          <li><a href="#">Cheese</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="container footer-bottom">
+      <div class="footer-call">
+        <i class="fa-solid fa-phone-volume"></i>
+        <div>
+          <span class="num">1900 - 6666</span>
+          <span class="label">Working 8:00 - 22:00</span>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <span>Follow Us:</span>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
